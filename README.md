@@ -4,9 +4,7 @@
   <code>C</code> · <code>C++23</code> · <code>Rust</code> · <code>x86-64</code> · <code>Linux</code> · <code>Vulkan</code>
 </p>
 
-<p>I'm a self-taught systems programmer. Lately I've been spending most of my time on <strong>low-level networking</strong> and low-latency media in C.</p>
-
-<p>I like tracing a packet from the NIC to the decoder. Where does it wait? Who owns the buffer? Can the next stage use it without a copy?</p>
+<p>I'm a self-taught systems programmer working mostly in C on <strong>low-level networking</strong> and low-latency media. I also write graphics code in C++ and systems tools in Rust.</p>
 
 <img src="./divider.svg" width="100%" alt="" />
 
@@ -24,6 +22,20 @@
     <td valign="top"><strong>▷ &nbsp; Media</strong><br/>Native codecs, frame pacing and GPU acceleration</td>
   </tr>
 </table>
+
+<h3>Currently exploring</h3>
+
+<ul>
+  <li>When is copying a packet cheaper than holding on to an AF_XDP buffer?</li>
+  <li>When does batching packets save enough CPU time to justify the extra latency?</li>
+  <li>How much jitter can a receiver absorb before it misses a frame deadline?</li>
+</ul>
+
+<h3>From NIC to decoder</h3>
+
+<img src="./packet-path.svg" width="100%" alt="Simplified media receive path from the NIC through the RX ring and frame reassembly to the decoder" />
+
+<p>I trace where each packet waits, who owns its buffer and when the NIC can reuse it.</p>
 
 <p align="center">
   <sub>Arch Linux &nbsp; / &nbsp; Gentoo &nbsp; · &nbsp; Neovim &nbsp; · &nbsp; tmux &nbsp; · &nbsp; GDB &nbsp; · &nbsp; RenderDoc</sub>

@@ -24,7 +24,7 @@
 <use href="#pcb"/><use href="#pcb" transform="translate(900 200) rotate(180)"/>
 <path stroke="#8497ab" stroke-width="2" d="M18 26h16m-8-8v16M866 26h16m-8-8v16M18 174h16m-8-8v16M866 174h16m-8-8v16"/>
 <g text-anchor="middle">
-<text x="450" y="53" font-size="17" letter-spacing="4" fill="#a5b4c4">SYSTEMS / GRAPHICS</text>
+<text x="450" y="53" font-size="17" letter-spacing="2" fill="#a5b4c4">NETWORKING / SYSTEMS / GRAPHICS</text>
 <text x="445" y="123" font-size="64" letter-spacing="4" fill="#edf3fa">graven471</text>
 <text x="450" y="167" font-size="19" fill="#b1c0d0">understand the machine, then build on top of it.</text>
 </g><rect class="cursor" x="641" y="118" width="27" height="5" fill="#c2d3e4"/>

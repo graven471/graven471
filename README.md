@@ -11,7 +11,7 @@
 <table>
   <tr>
     <td width="50%" valign="top"><strong>⇄ &nbsp; Networking</strong><br/>Kernel bypass, RX/TX queues and packet buffers</td>
-    <td width="50%" valign="top"><strong>⌗ &nbsp; Protocols</strong><br/>Wire formats, DHCPv4 options and protocol state machines</td>
+    <td width="50%" valign="top"><strong>⌗ &nbsp; e1000 driver</strong><br/>MMIO registers, DMA descriptor rings and interrupt handling</td>
   </tr>
   <tr>
     <td valign="top"><strong>◈ &nbsp; Systems</strong><br/>Allocators, memory ordering and ABI boundaries</td>

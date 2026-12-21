@@ -6,6 +6,8 @@
 
 <p>I'm a self-taught systems programmer working mostly in C on <strong>low-level networking</strong> and low-latency media. I also write graphics code in C++ and systems tools in Rust.</p>
 
+<p>Merged PR · <a href="https://github.com/smoltcp-rs/smoltcp/pull/1281">smoltcp #1281</a> — Parse NTP server addresses from DHCPv4 option 42.</p>
+
 <img src="./divider.svg" width="100%" alt="" />
 
 <table>

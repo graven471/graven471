@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 62" fill="none" font-family="ui-monospace,Consolas,monospace">
+<style>
+@keyframes pulse {50% {opacity:.22}}
+@keyframes flow {to {stroke-dashoffset:-640}}
+@media (prefers-reduced-motion:no-preference) {
+.cursor {animation:pulse 3s ease-in-out infinite}
+.flow {animation:flow 9s linear infinite}
+}
+</style>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M18 3v36"/><text x="66" y="58" font-size="16" text-anchor="middle" fill="#8192a4">67</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M114 3v36"/><text x="162" y="58" font-size="16" text-anchor="middle" fill="#8192a4">72</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M210 3v36"/><text x="258" y="58" font-size="16" text-anchor="middle" fill="#8192a4">61</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M306 3v36"/><text x="354" y="58" font-size="16" text-anchor="middle" fill="#8192a4">76</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M402 3v36"/><text x="450" y="58" font-size="16" text-anchor="middle" fill="#8192a4">65</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M498 3v36"/><text x="546" y="58" font-size="16" text-anchor="middle" fill="#8192a4">6E</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M594 3v36"/><text x="642" y="58" font-size="16" text-anchor="middle" fill="#8192a4">34</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M690 3v36"/><text x="738" y="58" font-size="16" text-anchor="middle" fill="#8192a4">37</text>
+<path stroke="#64778b" stroke-dasharray="3 4" d="M786 3v36"/><text x="834" y="58" font-size="16" text-anchor="middle" fill="#8192a4">31</text>
+<path d="M0 34H18V34h12V9h12V9h12V34h12V34h12V9h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V34h12V34h12V9h12V34h12V9h12V9h12V9h12V34h12V9h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V9h12V34h12V9h12V34h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V34h12V9h12V9h12V34h12V9h12V34h12V34h12V34h12V34h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V34h12V9h12V34H900" stroke="#8193a7" stroke-width="2"/><path class="flow" d="M0 34H18V34h12V9h12V9h12V34h12V34h12V9h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V34h12V34h12V9h12V34h12V9h12V9h12V9h12V34h12V9h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V9h12V34h12V9h12V34h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V34h12V9h12V9h12V34h12V9h12V34h12V34h12V34h12V34h12V9h12V9h12V34h12V9h12V9h12V9h12V34h12V34h12V9h12V9h12V34h12V34h12V34h12V9h12V34H900" stroke="#dae8f7" stroke-width="2.5" stroke-dasharray="85 555"/>
+</svg>

@@ -1,48 +1,28 @@
-<div align="center">
+<img src="./graven471_banner.svg" width="100%" alt="graven471 — systems and graphics" />
 
-<img src="./graven471_banner.svg" width="100%" alt="graven471" />
+<p align="center">
+  <code>C++23</code> · <code>Rust</code> · <code>x86-64</code> · <code>Vulkan</code> · <code>Linux</code>
+</p>
 
-<br/>
+<p>I'm a self-taught systems and graphics programmer. I like following code down to the instructions a CPU executes or the work a GPU schedules.</p>
 
-![C++23](https://img.shields.io/badge/C%2B%2B23-161b22?style=flat-square&logo=c%2B%2B&logoColor=c9d1d9)
-![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=c9d1d9)
-![x86-64](https://img.shields.io/badge/x86--64-161b22?style=flat-square&logo=assemblyscript&logoColor=c9d1d9)
-![Vulkan](https://img.shields.io/badge/Vulkan-161b22?style=flat-square&logo=vulkan&logoColor=c9d1d9)
-![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9)
+<img src="./divider.svg" width="100%" alt="" />
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>◈ &nbsp; Systems</strong><br/>Allocators, concurrency and ABI boundaries</td>
+    <td width="50%" valign="top"><strong>◇ &nbsp; Graphics</strong><br/>Vulkan synchronization and shader pipelines</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>⊞ &nbsp; Architecture</strong><br/>Cache behavior, SIMD and instruction scheduling</td>
+    <td valign="top"><strong>⌗ &nbsp; Binaries</strong><br/>x86-64 decoding, PE and ELF internals</td>
+  </tr>
+</table>
 
-<br/>
+<p align="center">
+  <sub>Arch Linux &nbsp; / &nbsp; Gentoo &nbsp; · &nbsp; Neovim &nbsp; · &nbsp; tmux &nbsp; · &nbsp; GDB &nbsp; · &nbsp; RenderDoc</sub>
+</p>
 
-Self-taught systems and graphics programmer.
+<img src="./waveform.svg" width="100%" alt="Digital signal encoding graven471 in ASCII" />
 
-I enjoy building things from first principles, understanding how software maps to hardware, and exploring what happens between source code and execution.
-
-### `0x00` — Interests
-
-```text
-systems     memory management, concurrency, runtimes
-graphics    rendering architecture, GPU execution
-binary      instruction decoding, executable formats
-hardware    microarchitecture, SIMD, cache behavior
-numerics    fixed-point arithmetic, numerical methods
-```
-
-### `0x01` — Environment
-
-```text
-host        Arch Linux / Gentoo
-languages   C, C++23, Rust, x86-64 Assembly
-compilers   Clang, GCC, rustc, NASM
-graphics    Vulkan, GLSL, SPIR-V
-tooling     Neovim, Git, tmux
-debugging   GDB, RenderDoc, Valgrind
-```
-
-<br/>
-
-<div align="center">
-
-<sub><code>build</code> &nbsp;·&nbsp; <code>break</code> &nbsp;·&nbsp; <code>inspect</code> &nbsp;·&nbsp; <code>understand</code> &nbsp;·&nbsp; <code>repeat</code></sub>
-
-</div>
+<p align="center"><sub>build &nbsp; · &nbsp; break &nbsp; · &nbsp; inspect &nbsp; · &nbsp; understand &nbsp; · &nbsp; repeat</sub></p>
